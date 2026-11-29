@@ -31,7 +31,7 @@ const Navber = () => {
                     onClick={closeMenu}
                     className="text-base font-semibold tracking-tight text-white"
                 >
-                   Md. Redoan Hasan<span className="text-orange-300">.</span>
+                   Md. Redoan Hasan
                 </Link>
 
                 <div className="hidden items-center gap-8 md:flex">
