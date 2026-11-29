@@ -1,6 +1,48 @@
 [
     {
     "id": 1,
+    "slug": "booknook",
+    "name": "BookNook",
+    "image": "/(Image)/booknook.png",
+    "techStack": ["Next.js", "Tailwind CSS", "Express.js", "MongoDB", "Better Auth", "JWT"],
+    "description": "A small online library where users can add books, borrow them for a few days, and return them from their own dashboard.",
+    "liveLink": "https://book-nook-client-fawn.vercel.app",
+    "githubClient": "https://github.com/mdredoanhasan/A8-BookNook",
+    "githubServer": "https://github.com/mdredoanhasan/A8-BookNook-Server",
+    "challenges": [
+      "Protecting private routes on the client and securing the Express API with JWT verification.",
+      "Building the borrow and return flow so each user only sees and manages their own books.",
+      "Deploying the client and the Express server as separate Vercel projects and connecting them reliably."
+    ],
+    "futureImprovements": [
+      "Add search, category filters and sorting on the All Books page.",
+      "Send due-date reminders and track overdue borrows.",
+      "Add book ratings and reviews from real readers."
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "mentorlagbe",
+    "name": "MentorLagbe",
+    "image": "/(Image)/mentorLagbe.png",
+    "techStack": ["Next.js", "TypeScript", "Tailwind CSS", "Express.js", "MongoDB", "Better Auth", "JWT", "Stripe"],
+    "description": "A role-based tuition marketplace where students find tutors, tutors apply for tuitions, and admins manage the platform.",
+    "liveLink": "https://mentor-lagbe-client-beta.vercel.app",
+    "githubClient": "https://github.com/mdredoanhasan/A-9-MentorLagbe-client",
+    "githubServer": "https://github.com/mdredoanhasan/A-9-MentorLagbe-Server",
+    "challenges": [
+      "Designing separate Student, Tutor and Admin roles with the right access control on both client and server.",
+      "Integrating Stripe payments and keeping the payment flow secure.",
+      "Keeping a larger full stack codebase organized across a Next.js client and an Express server."
+    ],
+    "futureImprovements": [
+      "Add in-app chat between students and tutors.",
+      "Add tutor reviews and ratings after completed tuitions.",
+      "Add advanced filters for subject, location and budget on the Browse Tuitions page."
+    ]
+  },
+  {
+    "id": 3,
     "slug": "bazardor",
     "name": "Bazardor",
     "image": "/(Image)/bazardor.png",
@@ -18,47 +60,7 @@
       "Add price alerts when an item goes above or below a chosen amount.",
       "Let users submit prices and verify them to keep data accurate."
     ]
-  },
-  
-  {
-    "id": 2,
-    "slug": "natures-platter",
-    "name": "Nature's Platter",
-    "image": "/(Image)/naturalplater.png",
-    "techStack": ["React", "Tailwind CSS", "JavaScript"],
-    "description": "A grocery e-commerce landing page that presents fresh products in a clean, easy-to-browse layout.",
-    "liveLink": "https://mdredoanhasan.github.io/Nature-s-Platter/",
-    "githubClient": "https://github.com/mdredoanhasan/Nature-s-Platter",
-    "challenges": [
-      "Building a consistent responsive layout for product sections across phones, tablets and desktops.",
-      "Optimizing product images so the page loads quickly without losing quality.",
-      "Making the design feel fresh and trustworthy for a grocery brand."
-    ],
-    "futureImprovements": [
-      "Add a working shopping cart and checkout flow.",
-      "Connect the site to a backend with a product database (Node.js and MongoDB).",
-      "Add product search, filters and customer reviews."
-    ]
-  },
-  {
-    "id": 3,
-    "slug": "devstack",
-    "name": "DevStack",
-    "image": "/(Image)/devstack.png",
-    "techStack": ["React", "Tailwind CSS", "JavaScript"],
-    "description": "An interactive tech stack builder where users can explore and pick the tools they need for their next project.",
-    "liveLink": "https://mdredoanhasan.github.io/Project-DevStack/",
-    "githubClient": "https://github.com/mdredoanhasan/Project-DevStack",
-    "challenges": [
-      "Managing the state of selected technologies across multiple components so the stack updates instantly.",
-      "Designing a clean, responsive layout that stays easy to use on small screens.",
-      "Organizing many tools into clear categories without overwhelming the user."
-    ],
-    "futureImprovements": [
-      "Let users save and share their custom stacks with a link.",
-      "Add user accounts with login so stacks can be stored.",
-      "Add more technology categories and short comparisons between tools."
-    ]
   }
-  
+
+ 
 ]

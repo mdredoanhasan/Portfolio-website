@@ -31,11 +31,11 @@ export default function ContactSection() {
   return (
     <section
       id="contact"
-      className="scroll-mt-20 bg-[#0a0a0f] px-4 py-16 text-white sm:px-6 sm:py-20 lg:px-8 lg:py-24"
+      className="scroll-mt-20 bg-[#101713] px-4 py-16 text-white sm:px-6 sm:py-20 lg:px-8 lg:py-24"
     >
-      <div className="mx-auto grid max-w-7xl gap-10 rounded-3xl border border-white/10 bg-linear-to-br from-white/4.5 to-white/1.5 p-6 sm:p-10 lg:grid-cols-[1fr_0.8fr] lg:items-center lg:p-14">
+      <div className="reveal-on-scroll glass-panel mx-auto grid max-w-7xl gap-10 rounded-3xl border border-[#34463B]/80 p-6 sm:p-10 lg:grid-cols-[1fr_0.8fr] lg:items-center lg:p-14">
         <div className="flex flex-col items-start gap-5">
-          <p className="text-sm font-medium uppercase tracking-[0.2em] text-cyan-300">
+          <p className="text-sm font-medium uppercase tracking-[0.2em] text-orange-300">
             Contact
           </p>
           <h2 className="max-w-xl text-4xl font-bold leading-[1.05] tracking-tight sm:text-5xl">
@@ -48,7 +48,7 @@ export default function ContactSection() {
           <button
             type="button"
             onClick={openContactModal}
-            className="cta-primary mt-2 inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0a0a0f]"
+            className="cta-primary mt-2 inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#101713]"
           >
             Start a conversation <span aria-hidden="true">↗</span>
           </button>
@@ -65,7 +65,7 @@ export default function ContactSection() {
                 rel={
                   link.href.startsWith("https://") ? "noreferrer" : undefined
                 }
-                className="flex items-center justify-between gap-4 rounded-2xl border border-white/10 bg-[#0a0a0f]/60 px-5 py-4 transition hover:border-cyan-300/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300"
+                className="flex items-center justify-between gap-4 rounded-2xl border border-[#34463B]/80 bg-[#101713]/60 px-5 py-4 transition hover:border-orange-300/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-300"
               >
                 <span className="text-sm text-gray-400">{link.label}</span>
                 <span className="truncate text-sm text-white sm:text-base">

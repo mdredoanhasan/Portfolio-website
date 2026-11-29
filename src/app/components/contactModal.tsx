@@ -65,19 +65,19 @@ export function ContactModalProvider({ children }: { children: ReactNode }) {
                         role="dialog"
                         aria-modal="true"
                         aria-labelledby="contact-modal-title"
-                        className="relative my-auto w-full max-w-xl rounded-3xl border border-white/10 bg-[#11111a] p-6 shadow-2xl shadow-violet-950/30 sm:p-8"
+                        className="modal-enter glass-panel relative my-auto w-full max-w-xl rounded-3xl border border-[#34463B]/80 bg-[#1A2520]/95 p-6 shadow-2xl shadow-orange-950/40 sm:p-8"
                         onClick={(event) => event.stopPropagation()}
                     >
                         <button
                             type="button"
                             onClick={() => setIsOpen(false)}
                             aria-label="Close contact form"
-                            className="absolute right-5 top-5 flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-gray-400 transition hover:border-white/30 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300"
+                            className="absolute right-5 top-5 flex h-10 w-10 items-center justify-center rounded-full border border-[#34463B]/80 text-gray-400 transition hover:border-[#34463B] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-300"
                         >
                             <span aria-hidden="true">×</span>
                         </button>
 
-                        <p className="text-sm font-medium uppercase tracking-[0.2em] text-cyan-300">
+                        <p className="text-sm font-medium uppercase tracking-[0.2em] text-orange-300">
                             Let&apos;s connect
                         </p>
                         <h2
@@ -101,7 +101,7 @@ export function ContactModalProvider({ children }: { children: ReactNode }) {
                                         required
                                         autoComplete="name"
                                         placeholder="Jane Smith"
-                                        className="w-full rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 text-white outline-none transition placeholder:text-gray-600 focus:border-cyan-300/70 focus:ring-2 focus:ring-cyan-300/15"
+                                        className="w-full rounded-xl border border-[#34463B]/80 bg-white/[0.04] px-4 py-3 text-white outline-none transition placeholder:text-gray-600 focus:border-orange-300/70 focus:ring-2 focus:ring-orange-300/15"
                                     />
                                 </label>
                                 <label className="space-y-2 text-sm text-gray-300">
@@ -112,7 +112,7 @@ export function ContactModalProvider({ children }: { children: ReactNode }) {
                                         required
                                         autoComplete="email"
                                         placeholder="you@example.com"
-                                        className="w-full rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 text-white outline-none transition placeholder:text-gray-600 focus:border-cyan-300/70 focus:ring-2 focus:ring-cyan-300/15"
+                                        className="w-full rounded-xl border border-[#34463B]/80 bg-white/[0.04] px-4 py-3 text-white outline-none transition placeholder:text-gray-600 focus:border-orange-300/70 focus:ring-2 focus:ring-orange-300/15"
                                     />
                                 </label>
                             </div>
@@ -123,12 +123,12 @@ export function ContactModalProvider({ children }: { children: ReactNode }) {
                                     required
                                     rows={4}
                                     placeholder="A short note about your idea, timeline, or question..."
-                                    className="w-full resize-y rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 text-white outline-none transition placeholder:text-gray-600 focus:border-cyan-300/70 focus:ring-2 focus:ring-cyan-300/15"
+                                    className="w-full resize-y rounded-xl border border-[#34463B]/80 bg-white/[0.04] px-4 py-3 text-white outline-none transition placeholder:text-gray-600 focus:border-orange-300/70 focus:ring-2 focus:ring-orange-300/15"
                                 />
                             </label>
                             <button
                                 type="submit"
-                                className="cta-primary w-full rounded-xl px-5 py-3.5 text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#11111a]"
+                                className="cta-primary w-full rounded-xl px-5 py-3.5 text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#1A2520]"
                             >
                                 Continue to email
                             </button>

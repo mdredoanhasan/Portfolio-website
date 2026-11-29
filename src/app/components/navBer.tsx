@@ -21,7 +21,7 @@ const Navber = () => {
     const closeMenu = () => setIsMenuOpen(false);
 
     return (
-        <header className="sticky top-0 z-40 border-b border-white/6 bg-[#0a0a0f]/85 backdrop-blur-xl">
+        <header className="sticky top-0 z-40 border-b border-[#34463B]/60 bg-[#101713]/85 backdrop-blur-2xl">
             <nav
                 aria-label="Main navigation"
                 className="mx-auto flex min-h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8"
@@ -31,7 +31,7 @@ const Navber = () => {
                     onClick={closeMenu}
                     className="text-base font-semibold tracking-tight text-white"
                 >
-                    Redoan Hasan<span className="text-cyan-300">.</span>
+                    Redoan Hasan<span className="text-orange-300">.</span>
                 </Link>
 
                 <div className="hidden items-center gap-8 md:flex">
@@ -52,7 +52,7 @@ const Navber = () => {
                         closeMenu();
                         openContactModal();
                     }}
-                    className="cta-primary hidden rounded-full px-5 py-2.5 text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 md:inline-flex"
+                    className="cta-primary hidden rounded-full px-5 py-2.5 text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-300 md:inline-flex"
                 >
                     Hire me
                 </button>
@@ -63,7 +63,7 @@ const Navber = () => {
                     aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
                     aria-expanded={isMenuOpen}
                     aria-controls="mobile-navigation"
-                    className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 text-white transition hover:border-white/25 md:hidden"
+                    className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[#34463B]/80 text-white transition hover:border-[#34463B] md:hidden"
                 >
                     {isMenuOpen ? <FiX size={20} /> : <FiMenu size={20} />}
                 </button>
@@ -72,7 +72,7 @@ const Navber = () => {
             {isMenuOpen && (
                 <div
                     id="mobile-navigation"
-                    className="border-t border-white/6 bg-[#0a0a0f] px-4 py-4 md:hidden"
+                    className="border-t border-[#34463B]/50 bg-[#101713] px-4 py-4 md:hidden"
                 >
                     <div className="mx-auto flex max-w-7xl flex-col gap-1">
                         {navigation.map((item) => (

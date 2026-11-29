@@ -23,16 +23,16 @@ export default async function ProjectDetailsPage({ params }: ProjectPageProps) {
     }
 
     return (
-        <main className="min-h-screen bg-[#0a0a0f] px-4 py-14 text-white">
+        <main className="min-h-screen bg-[#101713] px-4 py-14 text-white">
             <article className="container mx-auto max-w-4xl">
                 <Link
                     href="/#projects"
-                    className="text-sm font-medium text-cyan-400 transition hover:text-cyan-300"
+                    className="text-sm font-medium text-orange-300 transition hover:text-orange-200"
                 >
                     ← Back to projects
                 </Link>
 
-                <div className="relative mt-6 h-64 overflow-hidden rounded-2xl border border-white/10 sm:h-96">
+                <div className="relative mt-6 h-64 overflow-hidden rounded-2xl border border-[#34463B]/80 sm:h-96">
                     <Image
                         src={project.image}
                         alt={project.name}
@@ -44,7 +44,7 @@ export default async function ProjectDetailsPage({ params }: ProjectPageProps) {
                 </div>
 
                 <header className="mt-8">
-                    <p className="text-sm font-medium uppercase tracking-wider text-cyan-400">
+                    <p className="text-sm font-medium uppercase tracking-wider text-orange-300">
                         Featured project
                     </p>
                     <h1 className="mt-2 text-3xl font-bold md:text-5xl">
@@ -55,13 +55,13 @@ export default async function ProjectDetailsPage({ params }: ProjectPageProps) {
                     </p>
                 </header>
 
-                <section className="mt-8 rounded-2xl border border-white/10 bg-[#13131d] p-6">
+                <section className="mt-8 rounded-2xl border border-[#34463B]/80 bg-[#1A2520] p-6">
                     <h2 className="text-xl font-semibold">Technology stack</h2>
                     <ul className="mt-4 flex flex-wrap gap-2">
                         {project.techStack.map((technology) => (
                             <li
                                 key={technology}
-                                className="rounded-full border border-violet-500/30 bg-violet-500/10 px-3 py-1 text-sm text-violet-200"
+                                className="rounded-full border border-orange-300/25 bg-orange-300/10 px-3 py-1 text-sm text-orange-100"
                             >
                                 {technology}
                             </li>
@@ -70,7 +70,7 @@ export default async function ProjectDetailsPage({ params }: ProjectPageProps) {
                 </section>
 
                 <section className="mt-6 grid gap-6 sm:grid-cols-2">
-                    <div className="rounded-2xl border border-white/10 bg-[#13131d] p-6">
+                    <div className="rounded-2xl border border-[#34463B]/80 bg-[#1A2520] p-6">
                         <h2 className="text-xl font-semibold">Project links</h2>
                         <div className="mt-4 flex flex-col items-start gap-3 text-sm">
                             {isConfiguredLink(project.liveLink) ? (
@@ -78,7 +78,7 @@ export default async function ProjectDetailsPage({ params }: ProjectPageProps) {
                                     href={project.liveLink}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="text-cyan-400 transition hover:text-cyan-300"
+                                    className="text-orange-300 transition hover:text-orange-200"
                                 >
                                     View live project →
                                 </a>
@@ -92,7 +92,7 @@ export default async function ProjectDetailsPage({ params }: ProjectPageProps) {
                                     href={project.githubClient}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="text-cyan-400 transition hover:text-cyan-300"
+                                    className="text-orange-300 transition hover:text-orange-200"
                                 >
                                     Client repository →
                                 </a>
@@ -104,7 +104,7 @@ export default async function ProjectDetailsPage({ params }: ProjectPageProps) {
                         </div>
                     </div>
 
-                    <div className="rounded-2xl border border-white/10 bg-[#13131d] p-6">
+                    <div className="rounded-2xl border border-[#34463B]/80 bg-[#1A2520] p-6">
                         <h2 className="text-xl font-semibold">
                             Challenges faced
                         </h2>
@@ -116,7 +116,7 @@ export default async function ProjectDetailsPage({ params }: ProjectPageProps) {
                     </div>
                 </section>
 
-                <section className="mt-6 rounded-2xl border border-white/10 bg-[#13131d] p-6">
+                <section className="mt-6 rounded-2xl border border-[#34463B]/80 bg-[#1A2520] p-6">
                     <h2 className="text-xl font-semibold">
                         Future improvements and plans
                     </h2>
