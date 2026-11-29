@@ -8,7 +8,7 @@ const links = [
 
 const Footer = () => {
     return (
-        <footer className="border-t border-[#34463B]/60 bg-[#101713]/95">
+        <footer className="border-t border-[#3C5044]/60 bg-[#101713]/95">
             <div className="container mx-auto flex flex-col items-center justify-between gap-4 px-6 py-8 sm:flex-row">
                 <p className="text-sm text-gray-400">
                     © 2026 Redoan Hasan. All rights reserved.

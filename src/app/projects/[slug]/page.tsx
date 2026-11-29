@@ -32,7 +32,7 @@ export default async function ProjectDetailsPage({ params }: ProjectPageProps) {
                     ← Back to projects
                 </Link>
 
-                <div className="relative mt-6 h-64 overflow-hidden rounded-2xl border border-[#34463B]/80 sm:h-96">
+                <div className="relative mt-6 h-64 overflow-hidden rounded-2xl border border-[#3C5044]/80 sm:h-96">
                     <Image
                         src={project.image}
                         alt={project.name}
@@ -55,13 +55,13 @@ export default async function ProjectDetailsPage({ params }: ProjectPageProps) {
                     </p>
                 </header>
 
-                <section className="mt-8 rounded-2xl border border-[#34463B]/80 bg-[#1A2520] p-6">
+                <section className="mt-8 rounded-2xl border border-[#3C5044]/80 bg-[#1A2520] p-6">
                     <h2 className="text-xl font-semibold">Technology stack</h2>
                     <ul className="mt-4 flex flex-wrap gap-2">
                         {project.techStack.map((technology) => (
                             <li
                                 key={technology}
-                                className="rounded-full border border-orange-300/25 bg-orange-300/10 px-3 py-1 text-sm text-orange-100"
+                                className="rounded-full border border-[#3C5044]/80 bg-[#101713] px-3 py-1 text-sm text-gray-300"
                             >
                                 {technology}
                             </li>
@@ -70,7 +70,7 @@ export default async function ProjectDetailsPage({ params }: ProjectPageProps) {
                 </section>
 
                 <section className="mt-6 grid gap-6 sm:grid-cols-2">
-                    <div className="rounded-2xl border border-[#34463B]/80 bg-[#1A2520] p-6">
+                    <div className="rounded-2xl border border-[#3C5044]/80 bg-[#1A2520] p-6">
                         <h2 className="text-xl font-semibold">Project links</h2>
                         <div className="mt-4 flex flex-col items-start gap-3 text-sm">
                             {isConfiguredLink(project.liveLink) ? (
@@ -104,7 +104,7 @@ export default async function ProjectDetailsPage({ params }: ProjectPageProps) {
                         </div>
                     </div>
 
-                    <div className="rounded-2xl border border-[#34463B]/80 bg-[#1A2520] p-6">
+                    <div className="rounded-2xl border border-[#3C5044]/80 bg-[#1A2520] p-6">
                         <h2 className="text-xl font-semibold">
                             Challenges faced
                         </h2>
@@ -116,7 +116,7 @@ export default async function ProjectDetailsPage({ params }: ProjectPageProps) {
                     </div>
                 </section>
 
-                <section className="mt-6 rounded-2xl border border-[#34463B]/80 bg-[#1A2520] p-6">
+                <section className="mt-6 rounded-2xl border border-[#3C5044]/80 bg-[#1A2520] p-6">
                     <h2 className="text-xl font-semibold">
                         Future improvements and plans
                     </h2>

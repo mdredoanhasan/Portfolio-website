@@ -55,7 +55,7 @@ const SkillSection = () => {
             className="scroll-mt-20 bg-[#101713] px-4 py-16 sm:px-6 sm:py-20 lg:px-8"
         >
             <div className="mx-auto max-w-7xl">
-                <p className="text-xs font-medium uppercase tracking-[0.2em] text-orange-300">
+                <p className="text-xs font-medium uppercase tracking-[0.2em] text-gray-400">
                     What I do
                 </p>
                 <h2 className="mt-3 text-3xl font-bold text-white sm:text-4xl">
@@ -66,7 +66,7 @@ const SkillSection = () => {
                     {skills.map((skill, index) => (
                         <div
                             key={skill.title}
-                            className={`${index % 2 === 0 ? "reveal-from-left" : "reveal-from-right"} premium-card grid grid-cols-[0.8fr_1.2fr] overflow-hidden rounded-2xl border border-[#34463B]/80 bg-[#1A2520]`}
+                            className={`${index % 2 === 0 ? "reveal-from-left" : "reveal-from-right"} premium-card grid grid-cols-[0.8fr_1.2fr] overflow-hidden rounded-2xl border border-[#3C5044]/80 bg-[#1A2520]`}
                             style={{ animationDelay: `${(index % 2) * 120}ms` }}
                         >
                             <div
@@ -93,7 +93,7 @@ const SkillSection = () => {
                                     {skill.tags.map((tag) => (
                                         <li
                                             key={tag}
-                                            className="rounded-full border border-[#34463B]/80 bg-white/5 px-3 py-1 text-xs text-gray-300 sm:text-sm"
+                                            className="rounded-full border border-[#3C5044]/80 bg-white/5 px-3 py-1 text-xs text-gray-300 sm:text-sm"
                                         >
                                             {tag}
                                         </li>

@@ -33,9 +33,9 @@ export default function ContactSection() {
       id="contact"
       className="scroll-mt-20 bg-[#101713] px-4 py-16 text-white sm:px-6 sm:py-20 lg:px-8 lg:py-24"
     >
-      <div className="reveal-on-scroll glass-panel mx-auto grid max-w-7xl gap-10 rounded-3xl border border-[#34463B]/80 p-6 sm:p-10 lg:grid-cols-[1fr_0.8fr] lg:items-center lg:p-14">
+      <div className="reveal-on-scroll glass-panel mx-auto grid max-w-7xl gap-10 rounded-3xl border border-[#3C5044]/80 p-6 sm:p-10 lg:grid-cols-[1fr_0.8fr] lg:items-center lg:p-14">
         <div className="flex flex-col items-start gap-5">
-          <p className="text-sm font-medium uppercase tracking-[0.2em] text-orange-300">
+          <p className="text-sm font-medium uppercase tracking-[0.2em] text-gray-400">
             Contact
           </p>
           <h2 className="max-w-xl text-4xl font-bold leading-[1.05] tracking-tight sm:text-5xl">
@@ -65,7 +65,7 @@ export default function ContactSection() {
                 rel={
                   link.href.startsWith("https://") ? "noreferrer" : undefined
                 }
-                className="flex items-center justify-between gap-4 rounded-2xl border border-[#34463B]/80 bg-[#101713]/60 px-5 py-4 transition hover:border-orange-300/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-300"
+                className="flex items-center justify-between gap-4 rounded-2xl border border-[#3C5044]/80 bg-[#1A2520] px-5 py-4 transition hover:border-orange-300/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-300"
               >
                 <span className="text-sm text-gray-400">{link.label}</span>
                 <span className="truncate text-sm text-white sm:text-base">

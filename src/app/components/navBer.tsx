@@ -21,7 +21,7 @@ const Navber = () => {
     const closeMenu = () => setIsMenuOpen(false);
 
     return (
-        <header className="sticky top-0 z-40 border-b border-[#34463B]/60 bg-[#101713]/85 backdrop-blur-2xl">
+        <header className="sticky top-0 z-40 border-b border-[#3C5044]/60 bg-[#1A2520]/95 backdrop-blur-2xl">
             <nav
                 aria-label="Main navigation"
                 className="mx-auto flex min-h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8"
@@ -63,7 +63,7 @@ const Navber = () => {
                     aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
                     aria-expanded={isMenuOpen}
                     aria-controls="mobile-navigation"
-                    className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[#34463B]/80 text-white transition hover:border-[#34463B] md:hidden"
+                    className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[#3C5044]/80 text-white transition hover:border-[#3C5044] md:hidden"
                 >
                     {isMenuOpen ? <FiX size={20} /> : <FiMenu size={20} />}
                 </button>
@@ -72,7 +72,7 @@ const Navber = () => {
             {isMenuOpen && (
                 <div
                     id="mobile-navigation"
-                    className="border-t border-[#34463B]/50 bg-[#101713] px-4 py-4 md:hidden"
+                    className="border-t border-[#3C5044]/50 bg-[#1A2520] px-4 py-4 md:hidden"
                 >
                     <div className="mx-auto flex max-w-7xl flex-col gap-1">
                         {navigation.map((item) => (

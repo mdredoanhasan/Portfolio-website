@@ -72,7 +72,7 @@ const BannerPage = () => {
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label="GitHub profile"
-                            className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#34463B]/80 bg-white/3 text-gray-300 transition hover:border-orange-300/50 hover:bg-orange-500/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-300"
+                            className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#3C5044]/80 bg-white/3 text-gray-300 transition hover:border-orange-300/50 hover:bg-orange-500/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-300"
                         >
                             <FaGithub size={19} aria-hidden="true" />
                         </a>
@@ -81,7 +81,7 @@ const BannerPage = () => {
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label="LinkedIn profile"
-                            className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#34463B]/80 bg-white/3 text-gray-300 transition hover:border-orange-300/50 hover:bg-orange-500/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-300"
+                            className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#3C5044]/80 bg-white/3 text-gray-300 transition hover:border-orange-300/50 hover:bg-orange-500/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-300"
                         >
                             <FaLinkedinIn size={18} aria-hidden="true" />
                         </a>
@@ -91,7 +91,7 @@ const BannerPage = () => {
                         {skills.map((skill) => (
                             <li
                                 key={skill}
-                                className="rounded-full border border-[#34463B]/80 bg-white/3 px-3.5 py-2 text-xs text-gray-300 sm:text-sm"
+                                className="rounded-full border border-[#3C5044]/80 bg-white/3 px-3.5 py-2 text-xs text-gray-300 sm:text-sm"
                             >
                                 {skill}
                             </li>
@@ -104,7 +104,7 @@ const BannerPage = () => {
                         aria-hidden="true"
                         className="absolute left-1/2 top-[42%] h-[62%] w-[78%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(232,121,66,0.24)_0%,rgba(183,75,37,0.14)_48%,transparent_76%)] blur-2xl"
                     />
-                    <div className="float-slow relative mx-auto aspect-2/3 w-full">
+                    <div className=" relative mx-auto aspect-2/3 w-full">
                         <Image
                             src="/(Image)/banner.png"
                             alt="Portrait of Redoan Hasan"

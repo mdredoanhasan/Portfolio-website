@@ -25,7 +25,7 @@ export default function AboutSection() {
     >
       <div className="mx-auto flex max-w-7xl flex-col gap-10 py-16 sm:py-20 lg:flex-row lg:gap-16 lg:py-24">
         <div className="reveal-from-left flex flex-col gap-5 lg:w-100 lg:shrink-0">
-          <p className="text-sm font-medium uppercase tracking-[0.2em] text-orange-300">About</p>
+          <p className="text-sm font-medium uppercase tracking-[0.2em] text-gray-400">About</p>
           <h2 className="text-4xl font-bold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
             A little about me.
           </h2>
@@ -35,7 +35,7 @@ export default function AboutSection() {
           </p>
         </div>
 
-        <div className="flex flex-1 flex-col divide-y divide-[#34463B]/60 rounded-3xl border border-[#34463B]/80 bg-white/2.5">
+        <div className="flex flex-1 flex-col divide-y divide-[#3C5044]/60 rounded-3xl border border-[#3C5044]/80 bg-[#1A2520]">
           {blocks.map((b, index) => (
             <div key={b.title} className={`${index % 2 === 0 ? "reveal-from-right" : "reveal-from-left"} premium-card flex flex-col gap-3 p-5 sm:p-8`} style={{ animationDelay: `${index * 90}ms` }}>
               <h3 className="text-lg font-semibold sm:text-xl">{b.title}</h3>

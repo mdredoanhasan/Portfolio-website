@@ -6,7 +6,7 @@ const ProjectSection = () => {
     return (
         <section id="projects" className="scroll-mt-20 bg-[#101713] px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
             <div className="mx-auto max-w-7xl">
-                <p className="text-xs font-medium uppercase tracking-[0.2em] text-orange-300">
+                <p className="text-xs font-medium uppercase tracking-[0.2em] text-gray-400">
                     Portfolio
                 </p>
                 <h2 className="mt-3 text-3xl font-bold text-white sm:text-4xl">
@@ -17,7 +17,7 @@ const ProjectSection = () => {
                     {projects.map((project, index) => (
                         <div
                             key={project.id}
-                            className="premium-card project-card reveal-on-scroll group flex flex-col overflow-hidden rounded-2xl border border-[#34463B]/80 bg-[#1A2520] p-3 sm:p-4"
+                            className="premium-card project-card reveal-on-scroll group flex flex-col overflow-hidden rounded-2xl border border-[#3C5044]/80 bg-[#1A2520] p-3 sm:p-4"
                             style={{ animationDelay: `${index * 110}ms`, perspective: "900px" }}
                         >
                             <div className="relative h-48 w-full overflow-hidden rounded-xl">
@@ -31,7 +31,7 @@ const ProjectSection = () => {
                             </div>
 
                             <div className="flex flex-1 flex-col px-1 pb-1 pt-4">
-                                <p className="text-xs font-medium text-orange-300">
+                                <p className="text-xs font-medium text-gray-400">
                                     {project.techStack.join(' · ')}
                                 </p>
 
